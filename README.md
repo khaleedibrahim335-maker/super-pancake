@@ -1,2 +1,2 @@
-# super-pancake
+# campusbridge-africa
 a new creator
