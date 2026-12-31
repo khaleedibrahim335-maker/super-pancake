@@ -5,184 +5,154 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#081426">
-<title>CampusBridge Africa | Opportunities Without Borders</title>
+<title>CampusBridge Africa | Discover Your Future</title>
+
 <style>
 :root {
   --navy:#081426;
-  --navy2:#10243d;
+  --blue:#17385b;
   --gold:#f5bd50;
-  --white:#ffffff;
-  --muted:#aab8ca;
   --bg:#f4f7fb;
+  --muted:#718096;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,sans-serif;background:var(--bg);color:#17243a;line-height:1.6}
-header{background:var(--navy);color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px}
+header{background:var(--navy);color:white;padding:17px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px}
 .logo{font-size:21px;font-weight:800}
 .logo span{color:var(--gold)}
-nav{display:flex;gap:22px;align-items:center}
+nav{display:flex;gap:22px}
 nav a{color:#e2e9f3;text-decoration:none;font-size:14px}
 nav a:hover{color:var(--gold)}
-.hero{background:linear-gradient(125deg,#081426,#17385b);color:white;padding:85px 7% 95px}
+.hero{background:linear-gradient(125deg,#081426,#17385b);color:white;padding:75px 7% 85px}
 .hero-content{max-width:760px}
-.tag{color:var(--gold);font-weight:bold;font-size:13px;letter-spacing:2px;text-transform:uppercase}
-h1{font-size:clamp(38px,6vw,65px);line-height:1.12;margin:17px 0}
+.tag{color:var(--gold);font-weight:bold;font-size:13px;letter-spacing:2px}
+h1{font-size:clamp(38px,6vw,62px);line-height:1.12;margin:17px 0}
 .hero p{color:#c7d3e2;font-size:17px;max-width:600px}
-.search{display:flex;gap:10px;margin-top:30px;max-width:620px}
+.search{display:flex;gap:10px;margin-top:28px;max-width:620px}
 .search input{flex:1;min-width:0;padding:16px;border:0;border-radius:9px;font-size:15px}
-button{background:var(--gold);color:#17243a;border:0;border-radius:9px;padding:15px 23px;font-weight:bold;cursor:pointer}
+button{background:var(--gold);color:#17243a;border:0;border-radius:9px;padding:14px 21px;font-weight:bold;cursor:pointer}
 button:hover{filter:brightness(.94)}
-.stats{display:flex;gap:45px;margin-top:40px;flex-wrap:wrap}
-.stats strong{display:block;font-size:23px;color:var(--gold)}
-.stats small{color:#c7d3e2}
-main{max-width:1200px;margin:auto;padding:55px 7%}
-.section-heading{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:25px}
+main{max-width:1200px;margin:auto;padding:50px 7%}
+.section-heading{margin-bottom:22px}
 .section-heading h2{font-size:29px;color:var(--navy)}
-.section-heading p{color:#69778a}
-.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:55px}
-.category{background:white;padding:22px;border-radius:13px;border:1px solid #e5eaf1;cursor:pointer;transition:.2s}
-.category:hover{transform:translateY(-4px);border-color:var(--gold)}
-.category .emoji{font-size:27px}
-.category h3{font-size:16px;margin-top:10px}
-.category p{font-size:13px;color:#718096}
+.section-heading p{color:var(--muted)}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:50px}
+.category{background:white;padding:20px;border-radius:13px;border:1px solid #e5eaf1;cursor:pointer}
+.category:hover{border-color:var(--gold);transform:translateY(-3px)}
+.category .emoji{font-size:28px}
+.category h3{font-size:16px;margin-top:8px}
+.category p{font-size:13px;color:var(--muted)}
 .filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}
 .filter{background:white;border:1px solid #dce3ec;padding:9px 16px;border-radius:30px;color:#26364b}
-.filter.active{background:var(--navy);color:white;border-color:var(--navy)}
+.filter.active{background:var(--navy);color:white}
 .opportunities{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.op-card{background:white;border:1px solid #e5eaf1;border-radius:14px;padding:23px;display:flex;flex-direction:column;gap:12px}
-.op-card .type{font-size:11px;font-weight:bold;color:#93620b;background:#fff4d9;padding:5px 10px;border-radius:20px;width:max-content}
+.op-card{background:white;border:1px solid #e5eaf1;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:11px}
+.type{font-size:11px;font-weight:bold;color:#93620b;background:#fff4d9;padding:5px 10px;border-radius:20px;width:max-content}
 .op-card h3{font-size:19px;line-height:1.35;color:var(--navy)}
 .op-card p{font-size:14px;color:#68778a}
-.op-meta{font-size:13px;color:#526176;margin-top:auto}
-.op-card a{display:block;text-align:center;text-decoration:none;background:var(--navy);color:white;padding:11px;border-radius:8px;font-weight:bold;margin-top:5px}
-.op-card a:hover{background:#17385b}
-.empty{grid-column:1/-1;text-align:center;padding:35px;color:#68778a;background:white;border-radius:12px}
+.meta{font-size:13px;color:#526176;margin-top:auto}
+.details-btn{background:var(--navy);color:white;padding:11px;text-align:center;border-radius:8px;font-weight:bold}
+.details-btn:hover{background:var(--blue)}
 footer{background:var(--navy);color:#bdc9d9;padding:35px 7%;text-align:center;margin-top:30px}
 footer strong{color:var(--gold)}
+
+/* Opportunity details */
+#detailsPage{display:none;min-height:70vh;padding:40px 7%}
+.back-btn{background:#e6ebf2;color:var(--navy);margin-bottom:22px}
+.details-box{max-width:850px;margin:auto;background:white;padding:35px;border-radius:16px;border:1px solid #e5eaf1}
+.details-box h2{font-size:32px;color:var(--navy);line-height:1.25;margin:15px 0}
+.details-box h3{color:var(--navy);margin:25px 0 8px}
+.details-box p,.details-box li{color:#596a80}
+.details-box ul{padding-left:22px}
+.detail-meta{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0}
+.detail-meta span{background:#f0f3f8;padding:8px 12px;border-radius:7px;font-size:13px}
+.apply-btn{display:inline-block;background:var(--gold);color:var(--navy);padding:14px 22px;text-decoration:none;border-radius:8px;font-weight:bold;margin-top:25px}
+.notice{background:#fff7e5;border-left:4px solid var(--gold);padding:13px;margin-top:20px;font-size:13px;color:#70521a}
+
 @media(max-width:800px){
- .categories{grid-template-columns:repeat(2,1fr)}
- .opportunities{grid-template-columns:repeat(2,1fr)}
- nav{gap:12px}
+.categories{grid-template-columns:repeat(2,1fr)}
+.opportunities{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:560px){
- header{padding:16px 5%;flex-wrap:wrap}
- nav{width:100%;justify-content:space-between}
- nav a{font-size:12px}
- .hero{padding:65px 5% 70px}
- main{padding:40px 5%}
- .search{flex-direction:column}
- .search button{width:100%}
- .stats{gap:24px}
- .opportunities{grid-template-columns:1fr}
- .section-heading{align-items:start;flex-direction:column}
+header{padding:15px 5%;flex-wrap:wrap}
+nav{width:100%;justify-content:space-between;gap:8px}
+nav a{font-size:12px}
+.hero{padding:60px 5%}
+main{padding:38px 5%}
+.search{flex-direction:column}
+.search button{width:100%}
+.opportunities{grid-template-columns:1fr}
+#detailsPage{padding:25px 5%}
+.details-box{padding:23px}
+.details-box h2{font-size:26px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
   <div class="logo">CampusBridge <span>Africa.</span></div>
   <nav>
-    <a href="#home">Home</a>
+    <a href="#" onclick="showHome();return false">Home</a>
     <a href="#categories">Categories</a>
     <a href="#opportunities">Opportunities</a>
     <a href="#about">About</a>
   </nav>
 </header>
 
-<section class="hero" id="home">
+<div id="homePage">
+<section class="hero">
   <div class="hero-content">
-    <div class="tag">Your future starts here</div>
+    <div class="tag">YOUR FUTURE STARTS HERE</div>
     <h1>Big opportunities.<br>Bright African futures.</h1>
     <p>Discover scholarships, internships, grants and learning opportunities that can take your future further.</p>
     <div class="search">
-      <input id="searchInput" type="search" placeholder="Search opportunities..." aria-label="Search opportunities">
+      <input id="searchInput" placeholder="Search opportunities..." aria-label="Search opportunities">
       <button onclick="searchOpportunities()">Explore opportunities</button>
-    </div>
-    <div class="stats">
-      <div><strong>01</strong><small>One connected platform</small></div>
-      <div><strong>54</strong><small>African countries in view</small></div>
-      <div><strong>∞</strong><small>Possibilities ahead</small></div>
     </div>
   </div>
 </section>
 
 <main>
-  <section id="categories">
-    <div class="section-heading">
-      <div>
-        <h2>Explore categories</h2>
-        <p>Find the opportunity that matches your ambition.</p>
-      </div>
-    </div>
-    <div class="categories">
-      <div class="category" onclick="filterCategory('Scholarship')"><div class="emoji">🎓</div><h3>Scholarships</h3><p>Funding for your education</p></div>
-      <div class="category" onclick="filterCategory('Internship')"><div class="emoji">💼</div><h3>Internships</h3><p>Build real-world experience</p></div>
-      <div class="category" onclick="filterCategory('Grant')"><div class="emoji">💡</div><h3>Grants</h3><p>Support for your ideas</p></div>
-      <div class="category" onclick="filterCategory('Training')"><div class="emoji">🚀</div><h3>Training</h3><p>Learn valuable new skills</p></div>
-    </div>
-  </section>
+<section id="categories">
+  <div class="section-heading">
+    <h2>Explore categories</h2>
+    <p>Find the opportunity that matches your ambition.</p>
+  </div>
+  <div class="categories">
+    <div class="category" onclick="filterCategory('Scholarship')"><div class="emoji">🎓</div><h3>Scholarships</h3><p>Funding for education</p></div>
+    <div class="category" onclick="filterCategory('Internship')"><div class="emoji">💼</div><h3>Internships</h3><p>Build experience</p></div>
+    <div class="category" onclick="filterCategory('Grant')"><div class="emoji">💡</div><h3>Grants</h3><p>Support your ideas</p></div>
+    <div class="category" onclick="filterCategory('Training')"><div class="emoji">🚀</div><h3>Training</h3><p>Learn new skills</p></div>
+  </div>
+</section>
 
-  <section id="opportunities">
-    <div class="section-heading">
-      <div>
-        <h2>Featured opportunities</h2>
-        <p>Explore opportunities and take your next step.</p>
-      </div>
-    </div>
-    <div class="filters">
-      <button class="filter active" onclick="filterCategory('All',this)">All</button>
-      <button class="filter" onclick="filterCategory('Scholarship',this)">Scholarships</button>
-      <button class="filter" onclick="filterCategory('Internship',this)">Internships</button>
-      <button class="filter" onclick="filterCategory('Grant',this)">Grants</button>
-      <button class="filter" onclick="filterCategory('Training',this)">Training</button>
-    </div>
-    <div class="opportunities" id="opportunityList">
-      <article class="op-card" data-category="Scholarship">
-        <span class="type">Scholarship</span>
-        <h3>Undergraduate Scholarship Opportunities</h3>
-        <p>Explore funding opportunities that may support undergraduate studies.</p>
-        <div class="op-meta">Eligibility: Check official requirements</div>
-        <a href="https://www.mastercardfdn.org/" target="_blank" rel="noopener">Explore programme</a>
-      </article>
-      <article class="op-card" data-category="Internship">
-        <span class="type">Internship</span>
-        <h3>United Nations Careers and Internships</h3>
-        <p>Discover career and internship opportunities across the UN system.</p>
-        <div class="op-meta">Eligibility: Varies by vacancy</div>
-        <a href="https://careers.un.org/" target="_blank" rel="noopener">Explore opportunities</a>
-      </article>
-      <article class="op-card" data-category="Training">
-        <span class="type">Training</span>
-        <h3>Google Digital Skills</h3>
-        <p>Develop digital skills through online learning resources.</p>
-        <div class="op-meta">Eligibility: Check course details</div>
-        <a href="https://grow.google/" target="_blank" rel="noopener">Start learning</a>
-      </article>
-      <article class="op-card" data-category="Grant">
-        <span class="type">Grant</span>
-        <h3>Innovation and Entrepreneurship Support</h3>
-        <p>Discover programmes supporting entrepreneurs and innovative ideas.</p>
-        <div class="op-meta">Eligibility: Depends on programme</div>
-        <a href="https://www.tonyelumelufoundation.org/" target="_blank" rel="noopener">Explore programme</a>
-      </article>
-      <article class="op-card" data-category="Scholarship">
-        <span class="type">Scholarship</span>
-        <h3>Commonwealth Scholarships</h3>
-        <p>Explore scholarship opportunities for eligible Commonwealth applicants.</p>
-        <div class="op-meta">Eligibility: Varies by scholarship</div>
-        <a href="https://cscuk.fcdo.gov.uk/" target="_blank" rel="noopener">View scholarships</a>
-      </article>
-      <article class="op-card" data-category="Training">
-        <span class="type">Training</span>
-        <h3>Microsoft Learn</h3>
-        <p>Access technical learning paths and build practical digital skills.</p>
-        <div class="op-meta">Eligibility: Check individual learning paths</div>
-        <a href="https://learn.microsoft.com/training/" target="_blank" rel="noopener">Explore training</a>
-      </article>
-    </div>
-  </section>
+<section id="opportunities">
+  <div class="section-heading">
+    <h2>Featured opportunities</h2>
+    <p>Explore programmes and take your next step.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" onclick="filterCategory('All',this)">All</button>
+    <button class="filter" onclick="filterCategory('Scholarship',this)">Scholarships</button>
+    <button class="filter" onclick="filterCategory('Internship',this)">Internships</button>
+    <button class="filter" onclick="filterCategory('Grant',this)">Grants</button>
+    <button class="filter" onclick="filterCategory('Training',this)">Training</button>
+  </div>
+
+  <div class="opportunities" id="opportunityList"></div>
+</section>
 </main>
+</div>
+
+<section id="detailsPage">
+  <div class="details-box">
+    <button class="back-btn" onclick="showHome()">← Back to opportunities</button>
+    <div id="detailsContent"></div>
+  </div>
+</section>
 
 <footer id="about">
   <strong>CampusBridge Africa.</strong>
@@ -192,51 +162,159 @@ footer strong{color:var(--gold)}
 </footer>
 
 <script>
-const cards = [...document.querySelectorAll('.op-card')];
-
-function filterCategory(category, button) {
-  document.querySelectorAll('.filter').forEach(item => item.classList.remove('active'));
-  if (button) button.classList.add('active');
-
-  cards.forEach(card => {
-    card.style.display = category === 'All' || card.dataset.category === category ? 'flex' : 'none';
-  });
-
-  document.getElementById('opportunities').scrollIntoView({behavior:'smooth'});
+const opportunities = [
+{
+id:1,
+category:"Scholarship",
+title:"Mastercard Foundation Scholars Program",
+description:"Explore scholarship programmes supporting talented young people to access quality education and develop leadership skills.",
+eligibility:"Eligibility varies by participating university and programme. Check the official requirements.",
+requirements:["Meet the selected university's admission requirements.","Demonstrate the qualities requested by the scholarship programme.","Submit the required application documents."],
+benefits:["Scholarship support according to the participating programme.","Academic and leadership development opportunities.","Access to a wider student network."],
+deadline:"Check the official programme website for current deadlines.",
+link:"https://www.mastercardfdn.org/"
+},
+{
+id:2,
+category:"Internship",
+title:"United Nations Careers and Internships",
+description:"Explore internship and career opportunities across the United Nations system.",
+eligibility:"Requirements depend on the particular vacancy and location.",
+requirements:["Review the specific vacancy requirements.","Prepare an updated CV.","Submit the required application information."],
+benefits:["Professional experience.","Exposure to international working environments.","Opportunity to develop practical skills."],
+deadline:"Varies by vacancy. Check the official portal.",
+link:"https://careers.un.org/"
+},
+{
+id:3,
+category:"Training",
+title:"Google Digital Skills",
+description:"Build digital knowledge through learning resources and courses.",
+eligibility:"Course requirements vary. Check the selected course.",
+requirements:["Choose a learning path.","Create an account if required.","Complete the course activities."],
+benefits:["Digital knowledge.","Practical learning resources.","Opportunities to improve career skills."],
+deadline:"Check individual course availability.",
+link:"https://grow.google/"
+},
+{
+id:4,
+category:"Grant",
+title:"Tony Elumelu Foundation Entrepreneurship Programme",
+description:"Discover entrepreneurship support and programmes for African entrepreneurs.",
+eligibility:"Applicants must meet the programme's published eligibility conditions.",
+requirements:["Review the current application guidelines.","Prepare information about your business idea or enterprise.","Complete the official application."],
+benefits:["Entrepreneurship training.","Potential funding support for selected participants.","Business development opportunities."],
+deadline:"Check the official website for the current application cycle.",
+link:"https://www.tonyelumelufoundation.org/"
+},
+{
+id:5,
+category:"Scholarship",
+title:"Commonwealth Scholarships",
+description:"Explore scholarship opportunities for eligible applicants from Commonwealth countries.",
+eligibility:"Eligibility varies by scholarship and participating country.",
+requirements:["Check the specific scholarship requirements.","Prepare academic records.","Follow the official application process."],
+benefits:["Possible tuition and study support.","Academic development.","International learning experience."],
+deadline:"Varies by scholarship. Check the official website.",
+link:"https://cscuk.fcdo.gov.uk/"
+},
+{
+id:6,
+category:"Training",
+title:"Microsoft Learn",
+description:"Access learning paths and technical resources to develop practical technology skills.",
+eligibility:"Many learning resources are available online. Individual programmes may have conditions.",
+requirements:["Choose a learning path.","Follow the lessons and practical exercises.","Complete assessments where available."],
+benefits:["Technical knowledge.","Practical exercises.","Professional development."],
+deadline:"Learning paths have varying schedules.",
+link:"https://learn.microsoft.com/training/"
 }
+];
 
-function searchOpportunities() {
-  const query = document.getElementById('searchInput').value.trim().toLowerCase();
-  let count = 0;
+const list=document.getElementById("opportunityList");
 
-  document.querySelectorAll('.filter').forEach(item => item.classList.remove('active'));
-
-  cards.forEach(card => {
-    const match = card.textContent.toLowerCase().includes(query);
-    card.style.display = match ? 'flex' : 'none';
-    if (match) count++;
-  });
-
-  let empty = document.getElementById('emptyMessage');
-  if (!count) {
-    if (!empty) {
-      empty = document.createElement('div');
-      empty.id = 'emptyMessage';
-      empty.className = 'empty';
-      empty.textContent = 'No matching opportunities found. Try another search.';
-      document.getElementById('opportunityList').appendChild(empty);
-    }
-  } else if (empty) {
-    empty.remove();
-  }
-
-  document.getElementById('opportunities').scrollIntoView({behavior:'smooth'});
+function renderOpportunities(items){
+list.innerHTML="";
+if(items.length===0){
+list.innerHTML='<div style="grid-column:1/-1;padding:30px;text-align:center;background:white;border-radius:12px">No opportunities found. Try another search.</div>';
+return;
 }
-
-document.getElementById('searchInput').addEventListener('keydown', event => {
-  if (event.key === 'Enter') searchOpportunities();
+items.forEach(item=>{
+const card=document.createElement("article");
+card.className="op-card";
+card.innerHTML=`
+<span class="type">${item.category}</span>
+<h3>${item.title}</h3>
+<p>${item.description}</p>
+<div class="meta">Eligibility: See details</div>
+<button class="details-btn" onclick="openDetails(${item.id})">View opportunity →</button>`;
+list.appendChild(card);
 });
-</script>
+}
 
+function filterCategory(category,button){
+document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+if(button)button.classList.add("active");
+document.getElementById("searchInput").value="";
+renderOpportunities(category==="All"?opportunities:opportunities.filter(o=>o.category===category));
+document.getElementById("opportunities").scrollIntoView({behavior:"smooth"});
+}
+
+function searchOpportunities(){
+const q=document.getElementById("searchInput").value.toLowerCase().trim();
+document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+renderOpportunities(opportunities.filter(o=>(o.title+" "+o.category+" "+o.description).toLowerCase().includes(q)));
+document.getElementById("opportunities").scrollIntoView({behavior:"smooth"});
+}
+
+function openDetails(id){
+const item=opportunities.find(o=>o.id===id);
+if(!item)return;
+
+document.getElementById("homePage").style.display="none";
+document.getElementById("detailsPage").style.display="block";
+
+document.getElementById("detailsContent").innerHTML=`
+<span class="type">${item.category}</span>
+<h2>${item.title}</h2>
+<p>${item.description}</p>
+
+<div class="detail-meta">
+<span>🌍 African students: check eligibility</span>
+<span>📅 ${item.deadline}</span>
+</div>
+
+<h3>Who can apply?</h3>
+<p>${item.eligibility}</p>
+
+<h3>Requirements</h3>
+<ul>${item.requirements.map(r=>`<li>${r}</li>`).join("")}</ul>
+
+<h3>Potential benefits</h3>
+<ul>${item.benefits.map(b=>`<li>${b}</li>`).join("")}</ul>
+
+<h3>Application deadline</h3>
+<p>${item.deadline}</p>
+
+<div class="notice">Important: Always confirm eligibility, deadlines and programme details on the official website before applying.</div>
+
+<a class="apply-btn" href="${item.link}" target="_blank" rel="noopener noreferrer">Visit official website →</a>
+`;
+
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function showHome(){
+document.getElementById("detailsPage").style.display="none";
+document.getElementById("homePage").style.display="block";
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+document.getElementById("searchInput").addEventListener("keydown",e=>{
+if(e.key==="Enter")searchOpportunities();
+});
+
+renderOpportunities(opportunities);
+</script>
 </body>
 </html>
